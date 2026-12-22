@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidad — Timba</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #0d1117;
+      color: #e6edf3;
+      line-height: 1.7;
+      padding: 40px 20px;
+    }
+    .container { max-width: 680px; margin: 0 auto; }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 40px;
+    }
+    .chip {
+      width: 44px; height: 44px;
+      background: #f0b429;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 900; font-size: 22px; color: #1f6f4a;
+    }
+    h1 { font-size: 28px; font-weight: 800; color: #e6edf3; }
+    h2 { font-size: 17px; font-weight: 700; color: #f0b429; margin: 32px 0 10px; }
+    p, li { font-size: 15px; color: #8b949e; }
+    li { margin-left: 20px; margin-bottom: 6px; }
+    .updated {
+      font-size: 13px;
+      color: #8b949e;
+      margin-top: 4px;
+    }
+    .highlight {
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 10px;
+      padding: 20px 24px;
+      margin: 24px 0;
+    }
+    .highlight p { color: #e6edf3; font-size: 15px; }
+    footer {
+      margin-top: 56px;
+      padding-top: 24px;
+      border-top: 1px solid #30363d;
+      font-size: 13px;
+      color: #8b949e;
+    }
+    a { color: #58a6ff; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="logo">
+      <div class="chip">T</div>
+      <div>
+        <h1>Timba</h1>
+        <p class="updated">Política de Privacidad</p>
+      </div>
+    </div>
+
+    <div class="highlight">
+      <p><strong>Timba no tiene servidores propios y no recibe la información de tus partidas.</strong> Jugadores, movimientos y resultados se guardan solo en tu teléfono. La app muestra anuncios de Google AdMob, que usa el ID de publicidad del dispositivo (ver "Publicidad" más abajo).</p>
+    </div>
+
+    <h2>¿Qué información usa la app?</h2>
+    <p>Timba guarda localmente en tu teléfono:</p>
+    <ul>
+      <li>Los nombres y apodos de los jugadores que vos ingresás</li>
+      <li>Los movimientos y resultados de cada partida, y qué pagos ya se hicieron</li>
+      <li>La configuración del juego (fichas, multiplicador)</li>
+    </ul>
+    <p>Esta información no se envía a ningún servidor nuestro ni de terceros (tampoco a los anunciantes). Solo sale de tu teléfono cuando vos lo decidís, en los casos que se explican abajo.</p>
+
+    <h2>Cuándo se comparte información</h2>
+    <ul>
+      <li><strong>Mesa en vivo:</strong> si la activás, tu teléfono muestra la partida (nombres, saldos y movimientos, y los resultados de las partidas guardadas de cada jugador de la mesa) en una página que pueden abrir los dispositivos conectados a la misma red wifi local escaneando el código QR. Los datos viajan solo dentro de esa red local, no pasan por internet ni por ningún servidor, y la transmisión se corta cuando la detenés o guardás la partida. Cualquier persona conectada a esa red que tenga la dirección puede verla mientras está activa. Desde esa página cada invitado puede elegir cuál de los jugadores es (se recuerda solo en su navegador) y proponer compras o ventas de fichas: la propuesta llega a tu teléfono por la misma red local y solo se registra si vos la aprobás.</li>
+      <li><strong>Compartir:</strong> el texto, la imagen del resultado, el archivo para Tricount, el código QR de la partida y el backup se generan en tu teléfono y se envían únicamente a la app o persona que vos elijas.</li>
+      <li><strong>Copia de seguridad de Android:</strong> si tenés activada la copia de seguridad de tu teléfono, Android puede incluir los datos de Timba en el backup de tu cuenta de Google, igual que con otras apps. Esto lo administra Google y lo podés desactivar desde la configuración del teléfono.</li>
+    </ul>
+
+    <h2>Conexión a internet</h2>
+    <p>La app no necesita internet para funcionar. Si hay conexión, la usa para cargar los anuncios y para que Google Play te avise cuando hay una versión nueva de la app.</p>
+
+    <h2>Permisos del dispositivo</h2>
+    <p>Timba no usa la cámara, el micrófono, tus contactos ni tus archivos. Pide únicamente estos permisos, y solo para la mesa en vivo:</p>
+    <ul>
+      <li><strong>Red y wifi</strong> (acceso a la red, estado del wifi): para que tu teléfono pueda mostrar la mesa a los dispositivos de la red local y mantener el wifi activo mientras se transmite.</li>
+      <li><strong>Dispositivos cercanos</strong> (Android 13 o superior) o <strong>ubicación</strong> (Android 8 a 12): Android los exige para crear la red wifi propia de Timba ("Crear red Timba"). Se piden recién cuando tocás esa opción. <strong>Timba no lee ni guarda tu ubicación</strong>: en esas versiones de Android el permiso de ubicación es el requisito del sistema para crear redes wifi.</li>
+      <li><strong>Mantener la pantalla encendida</strong>: mientras transmitís, para que la conexión no se corte.</li>
+    </ul>
+
+    <h2>Publicidad</h2>
+    <p>En Android, Timba muestra anuncios de <strong>Google AdMob</strong>: un banner en la pantalla de Historial y, a veces, un anuncio de pantalla completa al guardar una partida. La mesa y la página de la mesa en vivo no tienen anuncios.</p>
+    <p>Para elegir y medir los anuncios, el SDK de AdMob, operado por Google, recopila y envía a Google:</p>
+    <ul>
+      <li>El <strong>ID de publicidad</strong> del dispositivo</li>
+      <li>La dirección IP y datos técnicos del dispositivo y la app (modelo, versión del sistema, idioma)</li>
+      <li>Interacciones con los anuncios (si se mostraron o se tocaron) y datos de diagnóstico</li>
+    </ul>
+    <p>Google puede usar estos datos para mostrar anuncios personalizados, medir su rendimiento y prevenir fraudes. Timba no envía a Google ningún dato de tus partidas ni de tus jugadores. El tratamiento de estos datos se rige por la <a href="https://policies.google.com/privacy">política de privacidad de Google</a> y por <a href="https://policies.google.com/technologies/partner-sites">cómo usa Google la información de los sitios y apps que usan sus servicios</a>.</p>
+    <p>Podés limitar los anuncios personalizados o borrar el ID de publicidad desde la configuración de tu teléfono (Configuración → Google → Anuncios, o Privacidad → Anuncios, según el modelo). Si estás en el Espacio Económico Europeo, el Reino Unido o Suiza, la app te pide el consentimiento antes de mostrar anuncios personalizados.</p>
+
+    <h2>Otros servicios de terceros</h2>
+    <p>La app no tiene analytics propios. Usa la biblioteca de Google Play para actualizaciones dentro de la app, que consulta a Google Play si hay una versión nueva. Ese servicio también se rige por la <a href="https://policies.google.com/privacy">política de privacidad de Google</a>.</p>
+
+    <h2>Menores de edad</h2>
+    <p>Timba no está dirigida a menores de 18 años y no recolecta a sabiendas información de menores.</p>
+
+    <h2>Cambios en esta política</h2>
+    <p>Si se agregan funciones que cambien cómo se maneja la información, esta página se actualiza antes de publicarlas.</p>
+
+    <h2>Contacto</h2>
+    <p>Para cualquier consulta: <a href="mailto:brunotoledost@gmail.com">brunotoledost@gmail.com</a></p>
+
+    <footer>
+      Última actualización: 22 de diciembre de 2026 ·
+      <a href="index.html">Timba</a>
+    </footer>
+  </div>
+</body>
+</html>
